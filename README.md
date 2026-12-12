@@ -6,13 +6,14 @@
 
 Two stars from inside the foil: this program writes the Yelp
 review a pack of instant noodles gives the person who keeps
-boiling it at 2am — a 12-pack bought "for guests," guest
-number nine served at 2:07, and nobody else ever invited. It
-writes the line to `/output/entry.txt` for pairwise judging.
+boiling it at 2am — a 12-pack bought "for guests," eight
+eaten alone, and number nine in the pot at 2:07 while ten,
+eleven and twelve wait their turn. It writes the line to
+`/output/entry.txt` for pairwise judging.
 
 ## Output
 
-The program writes a single line of 114 characters.
+The program writes a single line of 148 characters.
 Before writing, it checks the text is non-empty, at most
 199 characters, free of line breaks, and free of leading
 or trailing whitespace, and refuses to write otherwise,

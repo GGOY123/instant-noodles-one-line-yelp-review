@@ -15,11 +15,17 @@
 // 12-pack, guest number nine, 2:07) inside one mechanism the
 // title census shows nobody else using, and the payoff is a
 // direct consequence of the setup rather than a second joke.
+// Round 1 measured that verdict at rank 238 of 1,883: the
+// guests mechanism held, but the line never showed the
+// boiling moment criteria 1-2 centre on. This revision keeps
+// the 12-pack, the two stars and guest number nine, and puts
+// the pack in the pot at 2:07 with the count as the payoff.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const reviewLine =
-  "★★☆☆☆ He bought the 12-pack \"for guests.\" It's 2:07, " +
-  "I'm guest number nine, and nobody else has ever been invited.";
+  "★★☆☆☆ He bought the 12-pack \"for guests,\" then ate " +
+  "eight alone. At 2:07 I'm number nine in the pot; ten, " +
+  "eleven and twelve know how this party ends.";
 
 const MAX_CHARS = 199;
 
